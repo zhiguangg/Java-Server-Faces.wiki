@@ -4,7 +4,7 @@
 
 A simple JSF 2.2 project with facelet templates. No Maven. 
 
-Facelet templates are slightly customized from Chapter 12 of **_Mastering JavaServer Faces 2.2 by Anghel Leonard_**. This generic template customized intro page by selecting the desired sections and their corresponding css files to keep code slim.  
+Facelet templates are slightly customized from Chapter 12 of **_Mastering JavaServer Faces 2.2 by Anghel Leonard_**. This generic template can customize intro page by selecting the desired sections and only their corresponding css files to keep code slim.  
 
 ## **Requirements:**
 
