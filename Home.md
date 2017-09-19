@@ -1,6 +1,6 @@
 # Welcome to the Java-Server-Faces wiki!
 
-**## **## Introduction:****
+## **Introduction:**
 
 A simple JSF 2.2 project with facelet templates. No Maven. 
 
